@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy Policy — StackWithAI</title>
+<link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #0a0a0a;
+    --green: #00FF87;
+    --white: #ffffff;
+    --gray: #94A3B8;
+    --light: #CBD5E1;
+    --card: #111827;
+    --border: #1e2d3d;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    background: var(--bg);
+    color: var(--light);
+    font-family: 'DM Sans', sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    min-height: 100vh;
+  }
+  body::before {
+    content: '';
+    display: block;
+    height: 3px;
+    background: var(--green);
+    position: fixed;
+    top: 0; left: 0; right: 0;
+    z-index: 100;
+  }
+  header {
+    padding: 60px 0 40px;
+    border-bottom: 1px solid var(--border);
+    margin-bottom: 60px;
+  }
+  .container {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 0 32px;
+  }
+  .logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 40px;
+    text-decoration: none;
+  }
+  .logo-icon {
+    width: 36px;
+    height: 36px;
+    background: var(--green);
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Space Mono', monospace;
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--bg);
+  }
+  .logo-text {
+    font-family: 'Space Mono', monospace;
+    font-size: 16px;
+    font-weight: 700;
+    color: var(--green);
+    letter-spacing: 0.05em;
+  }
+  .badge {
+    display: inline-block;
+    background: rgba(0,255,135,0.1);
+    border: 1px solid rgba(0,255,135,0.3);
+    color: var(--green);
+    font-family: 'Space Mono', monospace;
+    font-size: 11px;
+    padding: 4px 12px;
+    border-radius: 100px;
+    margin-bottom: 20px;
+    letter-spacing: 0.1em;
+  }
+  h1 {
+    font-family: 'Space Mono', monospace;
+    font-size: clamp(28px, 4vw, 40px);
+    font-weight: 700;
+    color: var(--white);
+    line-height: 1.2;
+    margin-bottom: 12px;
+  }
+  .subtitle { color: var(--gray); font-size: 14px; font-family: 'Space Mono', monospace; }
+  .subtitle span { color: var(--green); }
+  section { margin-bottom: 48px; }
+  h2 {
+    font-family: 'Space Mono', monospace;
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--green);
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    margin-bottom: 16px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  h2::before {
+    content: '';
+    display: block;
+    width: 20px;
+    height: 2px;
+    background: var(--green);
+    flex-shrink: 0;
+  }
+  p { margin-bottom: 14px; color: var(--light); }
+  ul { list-style: none; margin-bottom: 14px; }
+  ul li {
+    padding: 6px 0 6px 20px;
+    position: relative;
+    color: var(--light);
+  }
+  ul li::before {
+    content: '→';
+    position: absolute;
+    left: 0;
+    color: var(--green);
+    font-family: 'Space Mono', monospace;
+    font-size: 12px;
+  }
+  .callout {
+    background: rgba(0,255,135,0.05);
+    border-left: 3px solid var(--green);
+    padding: 16px 20px;
+    border-radius: 0 8px 8px 0;
+    margin: 20px 0;
+    color: var(--light);
+    font-size: 14px;
+  }
+  .table-wrap { overflow-x: auto; margin: 20px 0; }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  th {
+    background: rgba(0,255,135,0.1);
+    color: var(--green);
+    font-family: 'Space Mono', monospace;
+    font-size: 11px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    padding: 10px 14px;
+    text-align: left;
+    border: 1px solid var(--border);
+  }
+  td {
+    padding: 10px 14px;
+    border: 1px solid var(--border);
+    color: var(--light);
+    vertical-align: top;
+  }
+  tr:nth-child(even) td { background: rgba(255,255,255,0.02); }
+  a { color: var(--green); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  footer {
+    border-top: 1px solid var(--border);
+    padding: 40px 0 60px;
+    margin-top: 80px;
+    text-align: center;
+    color: var(--gray);
+    font-size: 13px;
+    font-family: 'Space Mono', monospace;
+  }
+  footer a { color: var(--green); }
+</style>
+</head>
+<body>
+<div style="height:3px"></div>
+<header>
+  <div class="container">
+    <a class="logo" href="https://beacons.ai/stackwithai">
+      <div class="logo-icon">$</div>
+      <span class="logo-text">STACKWITHAI</span>
+    </a>
+    <div class="badge">LEGAL</div>
+    <h1>Privacy Policy</h1>
+    <p class="subtitle">Last updated: <span>May 2026</span></p>
+  </div>
+</header>
+
+<main class="container">
+
+  <section>
+    <h2>01 — Overview</h2>
+    <p>StackWithAI ("we", "us", "our") is committed to protecting your privacy. This Privacy Policy explains what information we collect, how we use it, and your rights regarding your data.</p>
+    <p>We operate a content creator channel and digital product store. Our primary touchpoints are TikTok (@stackwithai.sa), YouTube, and our Beacons.ai storefront.</p>
+    <div class="callout">
+      Short version: We collect minimal data, we don't sell it, and we use it only to operate our services.
+    </div>
+  </section>
+
+  <section>
+    <h2>02 — Information We Collect</h2>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Data Type</th>
+            <th>Source</th>
+            <th>Purpose</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Email address</td>
+            <td>Purchase on Beacons.ai or newsletter signup</td>
+            <td>Product delivery, updates</td>
+          </tr>
+          <tr>
+            <td>Payment info</td>
+            <td>Stripe (via Beacons.ai)</td>
+            <td>Transaction processing — we never see card details</td>
+          </tr>
+          <tr>
+            <td>TikTok access token</td>
+            <td>TikTok OAuth (operator only)</td>
+            <td>Publishing videos to @stackwithai.sa account only</td>
+          </tr>
+          <tr>
+            <td>Analytics data</td>
+            <td>TikTok / YouTube platform analytics</td>
+            <td>Content performance tracking — aggregated, not personal</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p>We do not collect sensitive personal information such as government IDs, health data, or precise geolocation.</p>
+  </section>
+
+  <section>
+    <h2>03 — TikTok API Usage</h2>
+    <p>StackWithAI uses TikTok's Content Posting API exclusively to publish video content to our own creator account (@stackwithai.sa). Specifically:</p>
+    <ul>
+      <li>We access only our own TikTok account — no third-party accounts</li>
+      <li>We use the scopes: <code style="color:var(--green);font-family:'Space Mono',monospace;font-size:12px">user.info.basic</code>, <code style="color:var(--green);font-family:'Space Mono',monospace;font-size:12px">video.publish</code>, <code style="color:var(--green);font-family:'Space Mono',monospace;font-size:12px">video.upload</code></li>
+      <li>Access tokens are stored locally on the operator's device only</li>
+      <li>No TikTok viewer data is collected, stored, or processed</li>
+      <li>We comply fully with TikTok's Developer Terms of Service</li>
+    </ul>
+    <div class="callout">
+      TikTok viewer data (comments, likes, follower information) is only accessed through TikTok's native analytics dashboard and is never exported or stored by us.
+    </div>
+  </section>
+
+  <section>
+    <h2>04 — How We Use Your Data</h2>
+    <p>Data collected is used exclusively for:</p>
+    <ul>
+      <li>Delivering purchased digital products to your email</li>
+      <li>Processing payments securely via Stripe</li>
+      <li>Sending product updates if you opted in</li>
+      <li>Publishing content to our own social media accounts</li>
+    </ul>
+    <p>We do not use your data for advertising, profiling, or sell it to any third party.</p>
+  </section>
+
+  <section>
+    <h2>05 — Third-Party Services</h2>
+    <p>We use the following third-party services that may process data on our behalf:</p>
+    <ul>
+      <li><strong style="color:var(--white)">Beacons.ai</strong> — storefront and link-in-bio platform</li>
+      <li><strong style="color:var(--white)">Stripe</strong> — payment processing</li>
+      <li><strong style="color:var(--white)">TikTok</strong> — content publishing via Content Posting API</li>
+      <li><strong style="color:var(--white)">YouTube / Google</strong> — content publishing via YouTube Data API v3</li>
+    </ul>
+    <p>Each of these services has its own Privacy Policy. We encourage you to review them.</p>
+  </section>
+
+  <section>
+    <h2>06 — Cookies & Tracking</h2>
+    <p>Our owned pages (this page, our Beacons storefront) do not use tracking cookies. Third-party platforms (TikTok, YouTube, Beacons.ai) may use their own cookies subject to their respective privacy policies.</p>
+  </section>
+
+  <section>
+    <h2>07 — Data Retention</h2>
+    <p>We retain your email address for as long as needed to deliver purchased products and comply with legal obligations. You may request deletion at any time by contacting us.</p>
+    <p>TikTok access tokens are stored locally and refreshed automatically. They are not transmitted to or stored on any external server operated by us.</p>
+  </section>
+
+  <section>
+    <h2>08 — Your Rights</h2>
+    <p>Depending on your jurisdiction, you may have the right to:</p>
+    <ul>
+      <li>Access the personal data we hold about you</li>
+      <li>Request correction or deletion of your data</li>
+      <li>Withdraw consent for email communications at any time</li>
+      <li>Lodge a complaint with your local data protection authority</li>
+    </ul>
+    <p>To exercise any of these rights, contact us at <a href="mailto:stackwithai.sa@gmail.com">stackwithai.sa@gmail.com</a>.</p>
+  </section>
+
+  <section>
+    <h2>09 — Changes to This Policy</h2>
+    <p>We may update this Privacy Policy periodically. Changes will be reflected by updating the "Last updated" date at the top of this page. We encourage you to review this page occasionally.</p>
+  </section>
+
+  <section>
+    <h2>10 — Contact</h2>
+    <p>For any privacy-related questions or requests:</p>
+    <p><a href="mailto:stackwithai.sa@gmail.com">stackwithai.sa@gmail.com</a></p>
+    <p>Or visit: <a href="https://beacons.ai/stackwithai">beacons.ai/stackwithai</a></p>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container">
+    <p>© 2026 StackWithAI — All rights reserved.</p>
+    <p style="margin-top:8px">
+      <a href="terms.html">Terms of Service</a> &nbsp;·&nbsp;
+      <a href="https://beacons.ai/stackwithai">beacons.ai/stackwithai</a>
+    </p>
+  </div>
+</footer>
+</body>
+</html>
